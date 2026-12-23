@@ -51,3 +51,7 @@ The original 85-case assessment involved AI-assisted contextual screening. Its r
 ## Citation and provenance
 
 Use the authors, title and version in [CITATION.cff](CITATION.cff). Cite the DOI of the archived release when available. AI assistance included workflow development, code, screening support, interpretation, visualisation and writing. The authors describe these uses in the manuscript. The original bibliographic content remains subject to its applicable terms.
+
+## Rights
+
+The [MIT license](LICENSE-code.md) covers only the original Python scripts and notebook code. The derived files in `data/` are available for inspection and verification. The authors reserve all applicable rights in those results and grant no open redistribution licence for them. Third-party rights and statutory exceptions are unaffected. No rights in Web of Science content are granted.

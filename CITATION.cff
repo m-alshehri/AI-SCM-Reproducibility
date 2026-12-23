@@ -15,5 +15,6 @@ keywords:
   - artificial intelligence
   - BERTopic
   - computational literature review
-abstract: "Verification code, topic summaries, and derived indicators for the study of research attention and technique–function associations. Source publications and abstracts are excluded."
+abstract: "Verification code, topic summaries, and derived indicators for the study of research attention and technique–function associations. MIT applies only to original code. Derived results are available for verification with all applicable rights reserved. Source publications and abstracts are excluded."
 repository-code: https://github.com/m-alshehri/AI-SCM-Reproducibility
+license: MIT
