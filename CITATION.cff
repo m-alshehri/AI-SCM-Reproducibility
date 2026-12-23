@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the archived software release and the associated manuscript when using these materials."
+type: software
+title: "Mapping Artificial Intelligence Research in Supply Chain Management: Reproducibility Package"
+version: 1.0.0
+authors:
+  - family-names: Alshehri
+    given-names: Mohammad A.
+    affiliation: University of Jeddah
+  - family-names: Alotaibi
+    given-names: Abdulaziz E.
+    affiliation: University of Jeddah
+keywords:
+  - supply chain management
+  - artificial intelligence
+  - BERTopic
+  - computational literature review
+abstract: "Verification code, topic summaries, and derived indicators for the study of research attention and technique–function associations. Source publications and abstracts are excluded."
+repository-code: https://github.com/m-alshehri/AI-SCM-Reproducibility

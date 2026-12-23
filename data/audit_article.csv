@@ -1,0 +1,31 @@
+,,obs,exp,q
+Machine learning,Procurement,13,11.223444688937787,0.864857142857143
+Machine learning,Forecasting,20,10.195639127825565,0.008
+Machine learning,Inventory,19,15.0250050010002,0.566
+Machine learning,Production,8,5.049209841968394,0.486
+Machine learning,Transport,35,27.584716943388678,0.458
+Deep learning,Procurement,10,8.325665133026606,0.8085000000000001
+Deep learning,Forecasting,16,6.843368673734747,0.006
+Deep learning,Inventory,20,10.822364472894579,0.0105
+Deep learning,Production,6,3.487097419483897,0.458
+Deep learning,Transport,15,18.719343868773755,0.5753333333333334
+Reinforcement learning,Procurement,3,2.5529105821164233,1.0
+Reinforcement learning,Forecasting,2,1.8447689537907581,1.0
+Reinforcement learning,Inventory,10,3.3300660132026407,0.006
+Reinforcement learning,Production,4,1.0752150430086018,0.0912
+Reinforcement learning,Transport,8,5.426085217043409,0.486
+Generative AI,Procurement,10,6.990598119623924,0.486
+Generative AI,Forecasting,7,6.108021604320864,1.0
+Generative AI,Inventory,9,9.272254450890179,1.0
+Generative AI,Production,3,3.1378275655131027,1.0
+Generative AI,Transport,17,17.00640128025605,1.0
+Fuzzy systems,Procurement,8,4.944788957791558,0.458
+Fuzzy systems,Forecasting,3,3.6779355871174233,1.0
+Fuzzy systems,Inventory,6,5.867573514702941,1.0
+Fuzzy systems,Production,0,1.739147829565913,0.5202857142857142
+Fuzzy systems,Transport,7,9.822764552910582,0.5753333333333334
+Agents,Procurement,3,2.8655731146229244,1.0
+Agents,Forecasting,0,1.4488897779555912,0.5753333333333334
+Agents,Inventory,5,2.8625725145029004,0.4656
+Agents,Production,2,0.6365273054610923,0.458
+Agents,Transport,5,3.5875175035007003,0.8085000000000001

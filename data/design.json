@@ -1,0 +1,71 @@
+{
+  "database": "Web of Science Core Collection",
+  "query": "(TI=(\"artificial intelligence\") OR AB=(\"artificial intelligence\") OR AK=(\"artificial intelligence\")) AND (TI=(\"supply chain management\") OR AB=(\"supply chain management\") OR AK=(\"supply chain management\"))",
+  "filters": [],
+  "screen": "992 dictionary matches + 18 of 85 reviewed by AI assistance. See scope audit and indicator rows.",
+  "rules": [
+    {
+      "Machine learning": "machine[ -]learning|ML",
+      "Deep learning": "deep[ -]learning|neural networks?|LSTM|CNNs?",
+      "Reinforcement learning": "reinforcement[ -]learning|Q[ -]learning",
+      "Generative AI": "generative (?:AI|artificial intelligence)|gen[ -]?AI|large language models?|LLMs?|ChatGPT",
+      "Fuzzy systems": "fuzzy",
+      "Agents": "multi[ -]?agent|agent[ -]based|software agents?|intelligent agents?"
+    },
+    {
+      "Procurement": "procurement|sourcing|supplier (?:selection|evaluation|assessment|ranking)",
+      "Forecasting": "(?:demand|sales) (?:forecast\\w*|prediction)|forecast\\w* (?:of )?(?:demand|sales)",
+      "Inventory": "inventor(?:y|ies)|replenish\\w*|safety stock|stockouts?",
+      "Production": "production (?:scheduling|planning|control)|job[ -]shop|lot[ -]sizing|scheduling",
+      "Transport": "logistics|transportation|freight|vehicle routing|last[ -]mile|shipment\\w*"
+    },
+    {
+      "strategic": "strategic[ -](?:decision\\w*|planning|level|choices?)",
+      "tactical": "tactical[ -](?:decision\\w*|planning|level|choices?)",
+      "operational": "operational[ -](?:decision\\w*|planning|level|choices?)"
+    },
+    {
+      "cost": "costs?|cost savings?",
+      "service": "service levels?|fill rates?|on[ -]time deliver(?:y|ies)",
+      "emissions": "emissions?|carbon footprints?",
+      "time": "lead times?|delivery times?|cycle times?"
+    }
+  ],
+  "anchors": [
+    [
+      "Artificial intelligence and machine learning support decisions.",
+      "Neural networks and deep learning predict outcomes.",
+      "Intelligent agents and generative AI automate tasks.",
+      "This review examines applications of artificial intelligence."
+    ],
+    [
+      "Digital transformation and information systems support decisions.",
+      "Regression and conventional statistical methods predict outcomes.",
+      "Mathematical programming and simulation optimise tasks.",
+      "This review examines applications of blockchain technology."
+    ],
+    [
+      "Supply chain management links suppliers and customers.",
+      "Production planning and inventory replenishment respond to demand forecasts.",
+      "Logistics and distribution networks manage freight and deliveries.",
+      "Purchasing and sourcing decisions affect supply chain resilience."
+    ],
+    [
+      "Corporate management links employees and customers.",
+      "Patient diagnosis and treatment planning respond to clinical needs.",
+      "Communication networks manage data and computing resources.",
+      "Marketing and financial decisions affect company performance."
+    ]
+  ],
+  "models": [
+    "all-MiniLM-L6-v2",
+    "BAAI/bge-small-en-v1.5",
+    "intfloat/e5-small-v2"
+  ],
+  "revisions": [
+    "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+    "ffb93f3bd4047442299a41ebb6fa998a38507c52"
+  ],
+  "threshold": "both margins > 0",
+  "seed": 2026
+}

@@ -1,0 +1,16 @@
+*
+!.gitignore
+!README.md
+!CITATION.cff
+!LICENSE*
+!requirements.txt
+!prepare.py
+!refit.py
+!verify.py
+!figures.py
+!Reproduce.ipynb
+!SHA256SUMS
+!data/
+!data/*.csv
+!data/design.json
+!data/versions.txt
