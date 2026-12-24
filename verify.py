@@ -82,3 +82,21 @@ for label,subset in [('primary_pairs',b),('vote',a[majority]),('vote_to25',a[maj
     np.testing.assert_allclose(bh(p),result.q)
     print(label,len(subset),'records, verified',len(result),'pairs')
 print('All verification checks passed.')
+
+# Descriptive sensitivity of the fixed topic to removing one year
+from pathlib import Path
+import pandas as pd
+import numpy as np
+rev_dir=Path('data')
+rev_I=pd.read_csv(rev_dir/'indicators.csv')
+rev_Y=rev_I[rev_I.primary & rev_I.year.between(2021,2025)]
+rev_L=pd.read_csv(rev_dir/'omit_year.csv',index_col=0)
+for year, expected in rev_L.slope_pp.items():
+    y=rev_Y[rev_Y.year!=year]
+    assert np.isclose(100*np.polyfit(y.year,y.after.eq(7).astype(float),1)[0],expected)
+rev_R=pd.read_csv(rev_dir/'decision_counts.csv',index_col=0)
+assert (rev_R.N >= rev_R.pair).all() and (rev_R.pair >= rev_R.Joint).all()
+assert (rev_R.Joint >= rev_R.JointContext).all()
+assert rev_R.loc['All',['N','pair','Joint','JointContext']].tolist()==[1010,272,41,22]
+print(rev_L.to_string())
+print(rev_R.to_string())

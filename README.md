@@ -1,15 +1,15 @@
 # AI in supply chain management · Reproducibility package
 
-[Open version 1.0.0 in Google Colab](https://colab.research.google.com/github/m-alshehri/AI-SCM-Reproducibility/blob/v1.0.0/Reproduce.ipynb) · [Download the versioned ZIP](https://github.com/m-alshehri/AI-SCM-Reproducibility/archive/refs/tags/v1.0.0.zip)
+[Open version 1.1.0 in Google Colab](https://colab.research.google.com/github/m-alshehri/AI-SCM-Reproducibility/blob/v1.1.0/Reproduce.ipynb) · [Download the versioned ZIP](https://github.com/m-alshehri/AI-SCM-Reproducibility/archive/refs/tags/v1.1.0.zip)
 
 **Mohammad A. Alshehri and Abdulaziz E. Alotaibi · University of Jeddah**
 
-Version 1.0.0 accompanies *Mapping Artificial Intelligence Research in Supply Chain Management: Topic Trends and Evidence for Production Decisions*. The files support independent checks of the computational review. No paper text, WoS export, document embeddings, private notebook outputs or photographs are distributed.
+Version 1.1.0 accompanies *Mapping Artificial Intelligence Research in Supply Chain Management: Topic Trends and Evidence for Production Decisions*. The files support independent checks of the computational review. No paper text, WoS export, document embeddings, private notebook outputs or photographs are distributed.
 
 ## Start with the public verification notebook
 
 1. Download the source ZIP for this version. Keep it zipped. Open the extracted copy of [Reproduce.ipynb](Reproduce.ipynb) in [Google Colab](https://colab.research.google.com/) using File → Upload notebook, or open it from the repository using the GitHub tab.
-2. Choose a fresh CPU runtime and Run all. When asked for data, select the original ZIP, or use the manuscript supplement IJPR_supplement_v3.zip. The notebook accepts only the 26 named data files with matching checksums. Do not supply the private Excel workbook.
+2. Choose a fresh CPU runtime and Run all. When asked for data, select the original ZIP, or use the manuscript supplement IJPR_supplement_v4.zip. The notebook accepts only the 28 named data files with matching checksums. Do not supply the private Excel workbook.
 3. Check the final confirmation and the three SVG charts. The notebook contains no saved results. The charts use the archived data underlying Figures 2–4, with a simplified layout. Figure 1 is conceptual.
 
 For a local check, extract the release, change to its root directory and use a fresh Python environment. The numerical checks were exercised with Python 3.12, NumPy 2.3.5 and pandas 2.2.3.
@@ -55,3 +55,9 @@ Use the authors, title and version in [CITATION.cff](CITATION.cff). Cite the DOI
 ## Rights
 
 The [MIT license](LICENSE-code.md) covers only the original Python scripts and notebook code. The derived files in `data/` are available for inspection and verification. The authors reserve all applicable rights in those results and grant no open redistribution licence for them. Third-party rights and statutory exceptions are unaffected. No rights in Web of Science content are granted.
+
+## Additional checks in version 1.1.0
+
+The base topic assignments and screening decisions are unchanged. The new decision_counts.csv is a descriptive, post hoc audit of text markers. N counts records in each subset. All remaining columns count only documents with both a task and a method (pair). ML, Opt and MC denote learning, optimisation and multicriteria or fuzzy vocabulary. Compare and Metric flag comparison and performance terms. Joint requires both. Sim, Case and Field flag simulation, case or data sources, and possible field settings. None indicates the absence of all three context markers. JointContext requires Joint and one or more context markers. Groups overlap. Field terms do not establish deployment. The broader dictionary differs from the original RQ3 and RQ4 definitions.
+
+To regenerate the tables in an authorised private workspace after prepare.py, run python decision_audit.py alongside the data folder. This also writes private row markers, a private author worksheet with blank judgements and an archive of derived outputs. Keep those local. Only aggregate additions are distributed. The worksheet combines the 85 referrals with 100 random lexical positives and provides no human labels. The public notebook checks the omission slopes in omit_year.csv and displays the archived counts. Recreating marker matches requires the original texts. Use the versioned source ZIP or IJPR_supplement_v4.zip for this notebook.
