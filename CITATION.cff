@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the archived software release and the associated manuscript when using these materials."
 type: software
-title: "Mapping Artificial Intelligence Research in Supply Chain Management: Reproducibility Package"
-version: 2.0.0
+title: "Mapping AI Research in Supply Chain Management: A Computational Assessment of Topic Stability and Production Decision Evidence in Web of Science (reproducibility package)"
+version: 2.1.0
 authors:
   - family-names: Alshehri
     given-names: Mohammad A.

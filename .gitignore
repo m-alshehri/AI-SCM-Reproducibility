@@ -23,3 +23,8 @@
 !revision/
 !revision/*.csv
 !revision/environment.txt
+
+!restricted.csv
+!lift.csv
+!transport.py
+!Supplement.md

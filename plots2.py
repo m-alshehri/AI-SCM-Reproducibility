@@ -53,5 +53,5 @@ save(3)
 T=pd.read_csv('revision/tests.csv').query("sample=='through25' and rule=='split'")
 assert len(T)==35 and T.N.eq(702).all()
 sig=T.q.to_numpy().reshape(7,5)<.05
-heat(T.obs.to_numpy().reshape(7,5),['Machine learning','Deep learning','Other neural terms','Reinforcement learning','Generative AI','Fuzzy systems','Agents'],T.task.unique(),4)
+heat(T.obs.to_numpy().reshape(7,5),['Machine learning','Deep learning markers','Other neural terms','Reinforcement learning','Generative AI','Fuzzy systems','Agents'],['Procurement','Forecasting','Inventory','Production','Transport and\nlogistics'],4)
 print('Checked 16 contrasts, 32 endpoints, 35 cells and six totals.')

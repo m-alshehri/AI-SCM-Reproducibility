@@ -1,13 +1,16 @@
-# Mapping Artificial Intelligence in Supply Chain Management
-## Screening Sensitivity, Topic Stability and Evidence for Production Decisions
+# Mapping AI Research in Supply Chain Management: A Computational Assessment of Topic Stability and Production Decision Evidence in Web of Science
 
-Mohammad A. Alshehri and Abdulaziz E. Alotaibi • University of Jeddah • Release 2.0.0
+Mohammad A. Alshehri and Abdulaziz E. Alotaibi • University of Jeddah • Release 2.1.0
 
-[Open in Colab](https://colab.research.google.com/github/m-alshehri/AI-SCM-Reproducibility/blob/v2.0.0/Reproduce.ipynb) · [Download source ZIP](https://github.com/m-alshehri/AI-SCM-Reproducibility/archive/refs/tags/v2.0.0.zip)
+[Open in Colab](https://colab.research.google.com/github/m-alshehri/AI-SCM-Reproducibility/blob/v2.1.0/Reproduce.ipynb) · [Download source ZIP](https://github.com/m-alshehri/AI-SCM-Reproducibility/archive/refs/tags/v2.1.0.zip)
 
-Use Runtime → Run all in a fresh CPU session. Select the source ZIP or IJPR_supplement_v5.zip at the upload prompt. The notebook reads only named, checksum-verified derived files. No private texts are needed. For local verification, extract the release, install requirements.txt in a fresh environment and run Reproduce.ipynb from its root. Use the citation metadata and version-specific Zenodo DOI.
+Use Runtime → Run all in a fresh CPU session. Select the source ZIP or IJPR_supplement_v6.zip at the upload prompt. The notebook reads only named, checksum-verified derived files. No private texts are needed. For local verification, extract the release, install requirements.txt in a fresh environment and run Reproduce.ipynb from its root. Use the citation metadata and version-specific Zenodo DOI.
 
-### What changed
+### Release 2.1.0
+
+[Supplementary Tables S1 and S2](Supplement.md) give threshold and k-means checks. The new transport.py reads only the archived flags and restricted.csv for public verification. With a licensed broad.jsonl it first checks both transport rules against the titles and abstracts. The row keys refer to the original export. The internal Transport field includes logistics in the broad rule. The restricted rule removes only logistics as a sufficient match. lift.csv contains both sets of 35 comparisons through 2025. Lift is observed count divided by the period-stratified permutation mean. No documents were removed for this comparison. The public notebook checks both tables and the 2024–2025 generative AI count. Use revision/tests.csv for lexical, both and other screening variants. No human reference labels were added.
+
+### Previous revision
 
 The retrieved records, initial decisions and archived reference partition are unchanged. After examining the original results, we chose the 702 records through 2025 for the main association analysis and retained 2026 as a sensitivity comparison. Seven technique categories replace six. We require the machine learning phrase, separate deep or specific architecture terms from other neural terms and examine indirect decision cues. Earlier 30-test tables remain in data for provenance. Their Deep learning label pools neural networks of unspecified depth. Use revision/tests.csv for revised results. Counts measure language, not interventions or decision quality.
 
@@ -21,7 +24,7 @@ The retrieved records, initial decisions and archived reference partition are un
 
 ### Licensed reconstruction
 
-Only in an authorised private workspace, place the matching original WOS.xls export next to the scripts. Install xlrd==2.0.2 and the modelling dependencies recorded in data/versions.txt and revision/environment.txt. Run prepare.py first. Check the original SHA-256 guard. The original query and dates cannot reconstruct the same database snapshot or row order. refit.py contains the original model workflow including the frozen decisions on 85 referrals. It is separate from the new checks and can print source material. Never share private logs. For the revised checks run scenarios.py, audit2.py and plots2.py from the release root in that order. decision_audit.py regenerates the separate decision-context audit and writes a private worksheet. Do not publish regenerated local files containing texts. A new export needs fresh screening. Software and hardware differences can change individual partitions.
+Only in an authorised private workspace, place the matching original WOS.xls export next to the scripts. Install xlrd==2.0.2 and the modelling dependencies recorded in data/versions.txt and revision/environment.txt. Run prepare.py first. Check the original SHA-256 guard. The original query and dates cannot reconstruct the same database snapshot or row order. refit.py contains the original model workflow including the frozen decisions on 85 referrals. It is separate from the new checks and can print source material. Never share private logs. For the revised checks run scenarios.py, audit2.py, transport.py and plots2.py from the release root in that order. decision_audit.py regenerates the separate decision-context audit and writes a private worksheet. Do not publish regenerated local files containing texts. A new export needs fresh screening. Software and hardware differences can change individual partitions.
 
 ### Rights and transparency
 
