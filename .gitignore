@@ -16,3 +16,10 @@
 !data/versions.txt
 
 !decision_audit.py
+
+!audit2.py
+!scenarios.py
+!plots2.py
+!revision/
+!revision/*.csv
+!revision/environment.txt
